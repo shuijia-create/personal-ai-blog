@@ -2,116 +2,104 @@ import type { BlogPost, Profile, Project } from '../../types/content'
 
 export const profile: Profile = {
   name: '税嘉',
-  title: '前端开发工程师 / Vue3 / TypeScript / 企业后台 / 跨端应用',
-  location: '四川 / 前端、跨端、企业信息化方向',
+  title: '前端开发工程师',
+  location: '四川',
   summary:
-    '5 年以上前端开发经验，长期参与 B 端后台、企业微信侧边栏、微信小程序、移动 H5、Electron 桌面客户端等项目。熟悉 Vue2/Vue3、TypeScript、组件封装、权限路由、接口联调、移动端适配和多端兼容处理。近期在补 Nuxt 4 全栈后台、Redis Session、RBAC、Prisma、Zod 等工程能力，目标是能把前端页面、接口、权限和部署链路讲清楚、做扎实。',
+    '5 年多前端开发经验。主要用 Vue 和 TypeScript 开发企业后台与企微侧边栏，也做微信原生小程序和 uni-app 跨端应用。',
   avatar: '/avatar.png',
   metrics: [
-    { value: '5+', label: '年前端经验', detail: '长期参与后台系统、H5、小程序、企业微信侧边栏和 Electron 项目' },
-    { value: '6', label: '类业务端场景', detail: 'PC Web、移动 H5、微信小程序、企业微信侧边栏、桌面客户端、Nuxt 后台' },
-    { value: 'Vue', label: '主技术栈', detail: 'Vue2/Vue3、TypeScript、Vite、Pinia、Element Plus、Vant' }
+    { value: '5+', label: '年前端经验', detail: '2021 年开始从事前端开发' },
+    { value: 'Vue', label: '企业应用', detail: 'Vue 2 / Vue 3、TypeScript、Element Plus、Vant' },
+    { value: '微信', label: '原生小程序', detail: '直播课程、消息订阅、移动运营工具' }
   ],
   highlights: [
-    'Vue2 / Vue3 / TypeScript / Vite / Pinia / Vue Router / Element Plus / Vant',
-    '企业后台、列表表单、权限路由、接口联调、状态管理和组件封装',
-    '企业微信侧边栏、微信小程序、移动 H5、JS-SDK 与端侧兼容处理',
-    'Electron 主应用和子应用通信、自动更新、electron-builder、NSIS 打包',
-    'Nuxt 4、Nitro API、Prisma、Redis Session、RBAC、Zod 等全栈补强'
+    '微信小程序 · 手机号授权与开课提醒',
+    '企微侧边栏 · 会话切换与订单查询',
+    '企业后台 · 素材审核与版本追溯',
+    '桌面客户端 · 应用通信与自动更新'
   ],
   skills: [
     {
-      name: '前端基础',
-      items: ['HTML', 'CSS', 'JavaScript', 'ES6+', 'TypeScript', '响应式布局', '移动端适配']
+      name: 'Vue 工程',
+      items: ['Vue 2 / 3', 'TypeScript', 'Vite', 'Pinia', 'Vue Router', 'Element Plus', 'Vant', 'qiankun']
     },
     {
-      name: 'Vue 技术栈',
-      items: ['Vue2', 'Vue3', 'Nuxt', 'Vuex', 'Pinia', 'Vue Router', 'Vite', 'Element Plus', 'Vant']
+      name: '小程序与 H5',
+      items: ['微信原生小程序', 'uni-app', 'WXML / WXSS', '订阅消息', '企业微信 JS-SDK', '移动端适配']
     },
     {
-      name: '跨端业务',
-      items: ['企业微信侧边栏', '微信小程序', '移动 H5', 'Electron', 'JSBridge', '企业微信 JS-SDK', '端侧兼容']
+      name: '桌面客户端',
+      items: ['Electron', 'IPC', 'electron-builder', 'NSIS', '自动更新']
     },
     {
-      name: '工程实践',
-      items: ['组件封装', '接口封装', '权限路由', '文件上传', 'PDF 预览', 'WebSocket', 'Git', '自动更新']
-    },
-    {
-      name: '全栈拓展',
-      items: ['Nuxt 4', 'Nitro server/api', 'Prisma', 'Redis Session', 'RBAC', 'Zod 校验', 'Dify/RAG 了解']
+      name: '全栈实践',
+      items: ['Nuxt 4', 'Nitro', 'Prisma', 'MySQL', 'Redis', 'Zod', 'RBAC']
     }
   ],
   focusAreas: [
     {
-      id: 'frontend',
-      label: '前端工程',
-      title: '能独立完成后台、H5 和多端页面落地',
-      summary:
-        '围绕 Vue 技术栈完成业务页面、公共组件、权限控制和接口联调，能把设计稿、业务规则和后端接口稳定落到可用页面。',
+      id: 'mini-program',
+      label: '微信小程序',
+      title: '把授权放到用户需要的操作上',
+      summary: '以直播课为例，浏览课程、预约提醒和进入直播间是三个不同的操作。每一步都要根据登录、订阅和开课状态决定下一步。',
       proof: [
-        '长期使用 Vue2/Vue3 + TypeScript 做业务页面和组件封装',
-        '熟悉 Element Plus、Vant、Pinia、Vue Router、权限路由和请求封装',
-        '处理过列表、表单、弹窗、审批、文件上传、PDF 预览、实时通讯和移动端适配'
+        '区分课程卡片和预约按钮的点击事件，避免预约时误跳详情页',
+        '手机号授权后提示用户继续订阅，预约登记成功后再更新按钮',
+        '已订阅的用户可直接查看预约结果，避免重复请求订阅'
       ]
     },
     {
       id: 'cross-end',
-      label: '跨端业务',
-      title: '熟悉企业微信侧边栏、小程序和移动 H5 开发场景',
-      summary:
-        '做过企业微信侧边栏、微信小程序和 H5 业务页面，关注登录态、页面跳转、端侧能力差异、移动端适配和接口联调。',
+      label: '企微侧边栏',
+      title: '让订单始终对应当前会话',
+      summary: '客服快速切换会话时，上一次查询可能更晚返回。订单列表要同时识别当前学员和筛选条件。',
       proof: [
-        '企业微信侧边栏项目包含客户详情、学员信息、订单、直播、通知、周报等业务模块',
-        '封装过弹窗、日历、Tab、选择器、客户详情、消息内容和 PDF 预览等公共组件',
-        '处理过 OSS 上传、PDF/视频预览、px2rem 适配、企业微信环境识别和页面跳转'
+        '切换会话时清除上一位学员的数据，身份不完整时暂停查询',
+        '忽略旧请求返回的数据，切换筛选条件后从第一页重新加载',
+        '区分查询失败和确实没有订单，翻页失败时保留列表并支持重试'
+      ]
+    },
+    {
+      id: 'frontend',
+      label: '企业后台',
+      title: '让统计结果能追溯到对应的素材版本',
+      summary: '审核人员从统计表打开一条历史申请时，需要看到提交当时的内容。素材后续可能已被修改。',
+      proof: [
+        '使用组织树选择部门或成员，点击查询后应用筛选条件',
+        '按申请权限显示详情入口，按版本加载素材内容和历史记录',
+        '固定分页区域，让长表格滚动时也能切换页码'
       ]
     },
     {
       id: 'fullstack',
-      label: 'Nuxt 后台',
-      title: '用 TypeScript 补齐前后端完整链路理解',
-      summary:
-        '使用 Nuxt 4 和 Nitro API 搭建后台项目，从页面、API client、server/api、service、Prisma、Redis Session 到权限校验形成完整闭环。',
+      label: 'Nuxt 全栈',
+      title: '从菜单权限到单条工单的访问控制',
+      summary: '在个人工单项目中，把能否进入页面、查看某张工单和执行某个操作分开判断。',
       proof: [
-        '实现登录鉴权、/api/me getInfo、动态菜单、页面权限和按钮权限',
-        '理解 Redis Session、RBAC、Zod 校验和 Prisma 数据访问在后台项目里的作用',
-        '能讲清楚工单列表、详情、新增、状态流转、通知和操作日志的分层链路'
-      ]
-    },
-    {
-      id: 'electron',
-      label: 'Electron',
-      title: '具备桌面客户端和 Web 子应用通信经验',
-      summary:
-        '参与过 Electron 桌面客户端相关工作，理解 Web 前端在桌面容器中的通信、打包、更新和异常处理方式。',
-      proof: [
-        '写过主应用与子应用通信，理解主进程、渲染进程和 IPC',
-        '做过自动更新、electron-builder、NSIS 安装包输出',
-        '能处理桌面端配置、异常提示、版本发布和多环境差异'
+        '服务端通过 Redis Session 恢复登录状态，前端按角色展示菜单和按钮',
+        '结合部门和经办人限制列表与详情可见范围',
+        '接单、提交结果、退回和关闭前，服务端再次检查操作权限与当前状态'
       ]
     }
   ],
   timeline: [
     {
-      period: '现在',
-      title: '强化 Vue 工程化与 Nuxt 全栈后台能力',
-      description:
-        '在已有 Vue/跨端经验基础上，继续补充 Nuxt 后台、接口分层、权限模型、数据库访问和线上部署能力。',
-      items: ['Nuxt 4 + TypeScript 后台项目', 'Redis Session 与 RBAC 权限', 'Prisma 数据访问', 'GitHub Pages 线上展示']
+      period: '2026',
+      title: '原生小程序与企微侧边栏',
+      description: '开发课程提醒和移动运营工具，处理授权回调、列表分页和快速切换会话时的数据更新。',
+      items: ['微信原生开发', 'TypeScript', 'Vue 3']
     },
     {
-      period: '2022 - 2026',
-      title: '多端业务项目落地',
-      description:
-        '主要围绕企业后台、Electron 客户端、企业微信侧边栏、微信小程序和 H5 业务开发。',
-      items: ['页面和组件开发', '接口联调和权限控制', '跨端兼容处理', '主子应用通信和自动更新']
+      period: '2022 – 2025',
+      title: '企业后台与桌面客户端',
+      description: '从后台组件和接口联调扩展到主子应用通信、客户端更新与 Windows 打包。',
+      items: ['Vue', 'Electron', 'IPC']
     },
     {
-      period: '2021 - 2022',
-      title: '后台系统和 H5 项目积累',
-      description:
-        '从页面还原、列表表单、订单售后到实时通讯模块，逐步建立完整业务开发习惯。',
-      items: ['后台管理系统', 'H5 活动页面', '公共组件封装', '业务模块联调']
+      period: '2021 – 2022',
+      title: '订单与售后管理',
+      description: '开发订单、售后和实时消息页面，封装表单、弹窗与状态展示组件。',
+      items: ['JavaScript', 'H5', 'WebSocket']
     }
   ],
   socials: [
@@ -122,23 +110,21 @@ export const profile: Profile = {
     {
       company: '成都先生科技',
       role: '前端开发工程师',
-      period: '2022.03 - 至今',
+      period: '2022.03 — 至今',
       points: [
-        '参与 B 端后台、Electron 客户端、企业微信侧边栏、微信小程序和 H5 项目开发，负责核心页面、业务模块、接口联调和多端兼容处理。',
-        '与产品、UI、后端协同完成需求拆解、排期评估和交互还原，推动业务从原型到上线落地。',
-        '封装公共组件、请求方法、权限处理和页面通用逻辑，降低重复开发成本并提升维护效率。',
-        '参与 Electron 主应用与子应用通信、自动更新和安装包相关工作，沉淀桌面端问题排查经验。',
-        '对企业微信侧边栏、小程序和 H5 场景进行适配，处理登录态、页面跳转、JS-SDK 调用和端侧兼容。'
+        '开发微信原生小程序，负责直播课预约、开课提醒和运营端的渠道管理。',
+        '开发企微侧边栏的学员和订单模块，解决快速切换会话时旧订单覆盖新列表的问题。',
+        '开发 CRM 素材审核统计，支持按部门和成员筛选、按版本回看送审内容。',
+        '参与 Electron 客户端通信、自动更新与打包，分离微前端的测试和生产配置。'
       ]
     },
     {
       company: '成都山莓科技公司',
       role: '前端开发工程师',
-      period: '2021.01 - 2022.01',
+      period: '2021.01 — 2022.01',
       points: [
-        '负责后台管理系统和 H5 页面开发，完成静态页面还原、接口联调、数据展示及业务交互。',
-        '参与项目框架搭建和公共组件封装，配合后端完成订单、售后、实时通讯等业务模块开发。',
-        '根据业务反馈调整页面交互和数据展示方式，提升后台人员的操作效率。'
+        '开发后台管理系统和移动 H5 页面，与后端联调订单、售后和实时消息模块。',
+        '参与搭建项目框架，将列表查询、表单和弹窗等重复交互封装为公共组件。'
       ]
     }
   ],
@@ -146,156 +132,150 @@ export const profile: Profile = {
     school: '南充职业技术学院',
     major: '计算机应用技术',
     degree: '专科',
-    period: '2017.09 - 2020.09'
+    period: '2017.09 — 2020.09'
   }
 }
 
 export const projects: Project[] = [
   {
-    id: 'enterprise-wechat-sidebar',
-    name: '企业微信侧边栏业务系统',
-    role: 'Vue3 前端开发 / 跨端业务',
-    category: '企业微信',
-    year: '2024 - 2025',
+    id: 'live-course-mini-program',
+    name: '直播课程预约小程序',
+    role: '微信原生开发',
+    category: '微信小程序',
+    year: '2026',
     status: '业务项目',
-    summary:
-      '基于 Vue3、Vite、TypeScript、Pinia、Vant 和 Element Plus 开发企业微信侧边栏业务页面，覆盖客户详情、学员信息、订单、直播、通知、周报、支付链接等模块。',
-    stack: ['Vue3', 'TypeScript', 'Vite', 'Pinia', 'Vant', 'Element Plus', 'Axios', 'Ali OSS'],
+    summary: '学员从首页或课程详情预约开课提醒，开播后可从课程卡片进入直播间。',
+    stack: ['TypeScript', 'WXML', 'WXSS', '订阅消息'],
     impact: [
-      '负责客户/学员信息、订单、直播、服务、通知等侧边栏业务页面开发',
-      '封装弹窗、日历、Tab、选择器、客户详情、消息内容和 PDF 预览等通用组件',
-      '处理企业微信环境下的登录态、接口联调、移动端适配、OSS 上传和文件预览'
+      '拆分课程浏览和预约授权，点击卡片查看详情，点击预约按钮处理手机号授权。',
+      '根据登录和订阅状态切换按钮，预约成功后同步对应课程的提醒状态。'
     ],
     detail: [
-      '项目代码按 api、views、components、utils 分层，业务接口包括 clientDetail、studentInfo、order、liveList、groupChat、weeklyReport 等模块。',
-      '公共组件沉淀在 components/common 和 msgContent 下，降低多业务页面的重复开发成本。',
-      '项目说明只展示技术职责和实现思路，不公开公司内部接口、客户数据和敏感业务规则。'
+      '首次预约时，手机号授权和微信订阅需要分步完成。授权后提示用户再次点击预约，收到订阅许可并登记成功后才显示“已订阅”。',
+      '已预约的学员再次点击时直接查看预约结果。课程卡片根据开播状态决定是否展示直播间入口。'
     ]
   },
   {
-    id: 'nuxt-admin-fullstack',
-    name: 'Nuxt 全栈后台管理系统',
-    role: '前端主导 / 全栈练习',
-    category: '后台系统',
-    year: '2026',
-    status: '可演示',
-    summary:
-      '用 Nuxt 4、Vue3、TypeScript、Element Plus、Pinia、Prisma 和 Redis Session 搭建后台管理系统，重点练习登录鉴权、RBAC 权限、工单流程、通知和操作日志。',
-    stack: ['Nuxt 4', 'TypeScript', 'Element Plus', 'Pinia', 'Prisma', 'Redis', 'Zod'],
+    id: 'enterprise-wechat-sidebar',
+    name: '企业微信学员服务侧边栏',
+    role: 'Vue 前端开发',
+    category: '企业微信',
+    year: '2024 – 2026',
+    status: '业务项目',
+    summary: '客服在聊天窗口内查看学员资料、服务记录、订单和直播参与情况。',
+    stack: ['Vue 3', 'TypeScript', 'Pinia', 'Vant', '企微 JS-SDK'],
     impact: [
-      '实现登录、退出、/api/me getInfo、动态菜单、页面权限和按钮权限',
-      '按 pages -> composables -> API client -> server/api -> services -> Prisma 分层',
-      '完成工单列表、详情、新增、状态流转、通知和操作日志的数据链路'
+      '处理登录过期和授权回跳，保留原页面的访问参数，让客服能继续之前的操作。',
+      '切换学员或订单来源时忽略旧请求的结果，避免慢响应覆盖当前列表。'
     ],
     detail: [
-      '登录态由 Redis Session 和 httpOnly cookie 维护，刷新页面时通过 useRequestFetch 转发 cookie 恢复用户信息。',
-      'RBAC 用角色、权限、角色权限关系控制菜单、页面和按钮，前端做页面跳转判断，接口侧继续兜底。',
-      '这个项目用于补齐前端到后端的完整理解，能解释页面、接口、服务层、数据库和权限之间的职责边界。'
+      '会话切换后先清空旧订单，确认当前学员身份后再查询。筛选条件变化时重置页码，翻页失败时保留已加载的数据和重试入口。',
+      '用回归测试覆盖授权回跳、切换学员时响应乱序、分页失败后重试等场景。'
+    ]
+  },
+  {
+    id: 'operations-mini-program',
+    name: '渠道运营小程序',
+    role: '微信原生开发',
+    category: '微信小程序',
+    year: '2026',
+    status: '业务项目',
+    summary: '运营人员可以在手机上按渠道和分组查找二维码与推广链接，批量维护选中项。',
+    stack: ['TypeScript', 'WXML', 'WXSS', 'scroll-view'],
+    impact: [
+      '开发渠道搜索、分组选择和批量操作，加载下一页时保留已勾选的记录。',
+      '区分首次加载、下拉刷新和触底加载，避免重复请求和刷新时列表闪烁。'
+    ],
+    detail: [
+      '用记录 ID 维护选中集合，分页追加后重新计算选中状态。更换查询条件时清空旧选择，避免把上次搜索的记录带入本次操作。',
+      '提交前增加二次确认，操作完成返回列表时刷新数据并退出批量模式。'
     ]
   },
   {
     id: 'mini-program-h5',
-    name: '微信小程序与移动 H5 业务页面',
-    role: '小程序 / 移动端前端',
-    category: '小程序/H5',
-    year: '2023 - 2025',
+    name: '小程序与 H5 订单中心',
+    role: 'uni-app 跨端开发',
+    category: '微信小程序',
+    year: '2026',
     status: '业务项目',
-    summary:
-      '参与微信小程序和移动 H5 业务页面开发，主要处理列表、表单、状态展示、业务跳转、接口联调、移动端适配和多端兼容。',
-    stack: ['微信小程序', 'H5', 'JavaScript', 'TypeScript', 'Vant', 'Axios', '移动端适配'],
+    summary: '在微信小程序和 H5 中开发订单列表、详情、收货地址与支付结果页面。',
+    stack: ['uni-app', 'Vue 3', 'JavaScript', 'H5'],
     impact: [
-      '完成小程序页面、表单、列表、状态流转和接口联调',
-      '处理移动端适配、端侧跳转、登录态和异常提示',
-      '把通用交互和业务状态抽成可复用方法，提升后续页面开发效率'
+      '封装登录请求，根据订单状态展示继续支付、修改地址和删除等操作。',
+      '从地址选择页返回时同步选中地址，刷新订单列表和各状态下的订单数量。'
     ],
     detail: [
-      '该类项目重点体现端侧经验：小程序、微信内 H5、普通浏览器和企业微信环境的能力边界不同。',
-      '页面开发不只做视觉还原，还要处理加载、空状态、错误提示、提交防重和接口异常。',
-      '作品集只描述技术职责，不展示不能公开的业务数据和内部页面。'
+      '用页面加载事件读取入口参数，在页面重新显示时更新订单。删除订单前弹窗确认，操作后同步列表和标签数量。'
+    ]
+  },
+  {
+    id: 'b-admin-workbench',
+    name: 'CRM 素材审核与统计后台',
+    role: 'Vue 前端开发',
+    category: '企业后台',
+    year: '2026',
+    status: '业务项目',
+    summary: '从部门统计表逐级查看成员的提交与审核记录，追溯每次申请对应的素材版本。',
+    stack: ['Vue 3', 'Element Plus', 'Pinia', 'Axios'],
+    impact: [
+      '接入组织树，支持按部门、成员和日期查询，统一统计表与明细的筛选条件。',
+      '按权限展示申请详情入口，按版本加载历史内容，避免把最新版当作送审版本。'
+    ],
+    detail: [
+      '将筛选项编辑和执行查询分开，点击查询后才应用部门条件。表格随内容区调整高度，分页始终保留在底部。'
     ]
   },
   {
     id: 'electron-live-client',
     name: '直播桌面客户端',
     role: 'Electron 前端开发',
-    category: 'Electron',
-    year: '2023 - 2024',
+    category: '桌面客户端',
+    year: '2023 – 2024',
     status: '业务项目',
-    summary:
-      '基于 Electron 和 Vue3 参与桌面客户端开发，覆盖主进程、渲染进程、子应用通信、自动更新和 NSIS 安装包输出。',
-    stack: ['Electron', 'Vue3', 'IPC', 'electron-builder', 'NSIS'],
+    summary: '参与 Vue 直播子应用与 Electron 主应用的集成，支持多窗口通信和客户端升级。',
+    stack: ['Electron', 'Vue 3', 'IPC', 'electron-builder', 'NSIS'],
     impact: [
-      '处理主应用与子应用消息通信',
-      '参与客户端自动更新和安装包输出',
-      '沉淀桌面端异常处理、多环境配置和版本发布经验'
+      '参与定义主应用与子应用间的消息格式，联调多窗口下的消息传递。',
+      '参与自动更新和 Windows 安装包制作，处理更新异常提示与版本配置。'
     ],
     detail: [
-      'Electron 项目体现普通 Web 前端之外的客户端经验，包括通信、窗口生命周期、异常反馈和本地环境差异。',
-      '主应用与子应用通信需要约定消息格式、错误反馈和生命周期边界。',
-      '自动更新和打包发布涉及版本号、安装包、更新源和用户侧异常提示。'
+      '围绕窗口打开、消息接收和窗口关闭检查通信时机。发布时核对安装包版本和更新源，排查不同环境下的更新问题。'
     ]
   },
   {
-    id: 'b-admin-workbench',
-    name: '企业后台管理工作台',
-    role: '前端开发 / 组件封装',
-    category: '前端工程',
-    year: '2021 - 2025',
-    status: '业务项目',
-    summary:
-      '参与多个 B 端后台系统开发，覆盖菜单权限、列表表格、复杂表单、审批流、文件上传、数据看板和业务状态流转。',
-    stack: ['Vue2', 'Vue3', 'TypeScript', 'Element Plus', 'Axios', 'Pinia'],
+    id: 'nuxt-admin-fullstack',
+    name: '工单管理与 AI 草稿助手',
+    role: 'Nuxt 全栈开发',
+    category: '个人实践',
+    year: '2026',
+    status: '个人项目',
+    sourceUrl: 'https://github.com/shuijia-create/vue3-nuxt-learning/tree/master/vue3%2Bnuxt%E5%90%8E%E5%8F%B0',
+    summary: '实现工单创建、接单、提交结果、退回和确认关闭，支持从问题描述生成待确认的草稿。',
+    stack: ['Nuxt 4', 'TypeScript', 'Prisma', 'MySQL', 'Redis', 'Zod'],
     impact: [
-      '封装请求层、表格、表单、弹窗和业务状态组件',
-      '配合后端完成权限、接口异常、登录失效和业务校验处理',
-      '对页面加载、表格交互、空状态和错误提示做体验优化'
+      '用 Redis 管理会话，服务端按角色、部门与经办人限制工单访问。',
+      '接入通义千问，用 Zod 校验草稿字段，用户确认后再创建工单。'
     ],
     detail: [
-      '后台系统最考验稳定性和细节，列表、表单、权限、异常处理都要做扎实。',
-      '这类项目能体现长期业务开发经验，包括需求理解、页面抽象、接口联调和上线维护。',
-      '项目说明聚焦模块类型、技术点和工程实践，不涉及真实业务数据。'
+      '将生成草稿和创建工单设为两个独立操作。草稿列出缺失信息，用户确认后才创建工单，并可在详情中回看 AI 建议。',
+      '未配置模型时使用明确标注的本地示例，便于独立调试工单流程。'
     ]
   },
   {
     id: 'dify-rag-support',
-    name: 'Dify RAG 智能客服 Demo',
-    role: '智能客服接入练习',
-    category: '工程拓展',
+    name: 'Dify 知识库问答原型',
+    role: 'AI 应用接入',
+    category: '个人实践',
     year: '2026',
-    status: '学习 Demo',
-    summary:
-      '用 Dify 知识库、Chatflow、知识检索节点和 Flask/Vue 接口调用做智能客服原型，重点理解前端如何接入流式回答和错误处理。',
-    stack: ['Dify', 'RAG', 'Flask', 'Vue3', 'Streaming API'],
+    status: '个人项目',
+    summary: '用 Dify Chatflow 串联文档检索和客服问答，在 Vue 页面逐段展示回答。',
+    stack: ['Vue 3', 'Flask', 'Dify', 'RAG', 'SSE'],
     impact: [
-      '理解 query、inputs、user、response_mode 等 Dify API 参数',
-      '处理 SSE 流式响应，让前端逐字输出',
-      '把知识库检索结果约束到客服回答流程里'
+      '将用户问题和知识库检索结果交给模型，限定回答所依据的资料范围。',
+      '解析 SSE 文本片段，在页面逐段展示回答，处理接口错误与空响应。'
     ],
     detail: [
-      '核心链路是：用户提问 -> 知识检索 -> LLM 根据资料回答 -> 前端流式展示。',
-      '踩过 404、405、500、answer 字段不存在、streaming 解析等问题，因此能解释 Dify API 调用细节。',
-      '该项目作为工程拓展展示，不放在主线经历前面，避免把真实前端项目弱化。'
-    ]
-  },
-  {
-    id: 'personal-portfolio',
-    name: '个人作品集与项目展示站',
-    role: 'Nuxt 开发 / 线上展示',
-    category: '作品集',
-    year: '2026',
-    status: '已上线',
-    summary:
-      '用 Nuxt 4、TypeScript、Nitro API 和 GSAP 搭建个人作品集，集中展示工作经历、项目能力、技术文章和联系方式。',
-    stack: ['Nuxt 4', 'TypeScript', 'Nitro API', 'GSAP', 'VueUse', 'GitHub Pages'],
-    impact: [
-      '使用 server/api 输出 Profile、Projects、Posts 内容，前端通过 composable 统一请求',
-      '加入项目筛选、能力切换、博客搜索和响应式布局，方便面试官快速了解经历',
-      '通过 typecheck 和 build 验证后部署到 GitHub Pages'
-    ],
-    detail: [
-      '这个站点用于面试投递，重点是让项目经历、技术职责和联系方式清晰可读。',
-      '内容层放在 server/data，接口层放在 server/api，页面层只消费统一的数据结构，后续可以接 CMS 或数据库。',
-      '交互层使用 GSAP 和 IntersectionObserver 做滚动进入动画，提升阅读节奏但不影响内容可访问性。'
+      '将知识检索、回答生成和前端展示拆开调试，分别检查是否检索到资料、返回的事件类型以及页面上的文本拼接结果。'
     ]
   }
 ]

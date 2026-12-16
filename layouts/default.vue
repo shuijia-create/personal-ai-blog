@@ -1,20 +1,29 @@
+<script setup lang="ts">
+import { Printer } from 'lucide-vue-next'
+
+const route = useRoute()
+
+function printPage() {
+  window.print()
+}
+</script>
+
 <template>
   <div>
     <header class="site-header">
-      <NuxtLink class="brand" to="/">
-        <span class="brand-mark">SJ</span>
-        <span>税嘉</span>
-      </NuxtLink>
-
-      <nav class="site-nav" aria-label="主导航">
-        <NuxtLink to="/">首页</NuxtLink>
-        <NuxtLink class="nav-anchor" to="/#fit" active-class="" exact-active-class="">能力</NuxtLink>
-        <NuxtLink class="nav-anchor" to="/#experience" active-class="" exact-active-class="">经历</NuxtLink>
-        <NuxtLink to="/blog">博客</NuxtLink>
-        <NuxtLink class="nav-anchor" to="/#projects" active-class="" exact-active-class="">项目</NuxtLink>
-      </nav>
+      <div class="container navigation">
+        <nav class="site-nav" aria-label="主导航">
+          <NuxtLink to="/">简历</NuxtLink>
+          <NuxtLink to="/#experience" :aria-current="route.hash === '#experience' ? 'location' : undefined">经历</NuxtLink>
+          <NuxtLink to="/#projects" :aria-current="route.hash === '#projects' ? 'location' : undefined">项目</NuxtLink>
+          <NuxtLink to="/#about" :aria-current="route.hash === '#about' ? 'location' : undefined">技能</NuxtLink>
+          <NuxtLink to="/blog">博客</NuxtLink>
+        </nav>
+        <button class="print-link" type="button" aria-label="打印或另存为 PDF" @click="printPage">
+          <Printer :size="16" /><span>打印</span>
+        </button>
+      </div>
     </header>
-
     <main>
       <slot />
     </main>

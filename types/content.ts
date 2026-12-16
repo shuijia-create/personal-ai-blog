@@ -66,6 +66,7 @@ export interface Project {
   category: string
   year: string
   status: string
+  sourceUrl?: string
   summary: string
   stack: string[]
   impact: string[]

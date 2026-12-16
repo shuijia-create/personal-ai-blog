@@ -35,7 +35,7 @@ const filteredPosts = computed(() => {
           summary="围绕 Vue、Nuxt、企业微信侧边栏、Electron、后台权限和工程化持续整理。"
         />
 
-        <div class="blog-toolbar reveal-panel">
+        <div class="blog-toolbar">
           <label class="search-field">
             <span>搜索文章</span>
             <input v-model="searchText" type="search" placeholder="输入 Vue、Nuxt、企业微信..." />
@@ -70,6 +70,5 @@ const filteredPosts = computed(() => {
         <BlogPreviewList v-else :posts="filteredPosts" />
       </div>
     </section>
-    <RevealMotion />
   </div>
 </template>

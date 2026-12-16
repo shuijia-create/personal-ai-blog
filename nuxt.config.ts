@@ -23,7 +23,7 @@ export default defineNuxtConfig({
       meta: [
         {
           name: 'description',
-          content: '税嘉的个人介绍、Vue 前端项目、企业微信侧边栏、Nuxt 后台、Electron 和跨端业务实践。'
+          content: '税嘉，5 年以上前端开发经验。代表项目涵盖微信原生小程序、uni-app、企业微信侧边栏、Vue 企业后台和 Electron 客户端。'
         }
       ]
     }
